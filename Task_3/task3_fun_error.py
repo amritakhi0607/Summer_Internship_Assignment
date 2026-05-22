@@ -1,22 +1,28 @@
-def safe_divide(a,b):
+def safe_divide(a, b):
+
     """
-    DIVIDES TWO NUMBERS SAFELY 
-    HANDLES DIVISION BY ZERO
-    
+    Safely divides two numbers.
+    Handles division by zero
+    and invalid inputs.
     """
 
-    try :
-        x = a/b
-        print(x) 
+    try:
+
+        result = a / b
+
+        print(f"\nResult: {result}")
+
     except ZeroDivisionError:
-        print("Cannot divide by zero")
 
+        print("\nError: Cannot divide by zero")
 
-    
-try:
-    a = int(input("Enter a number:"))
-    b = int(input("Enter a number:"))
-    safe_divide(a,b)
-except ValueError:
-    print("Use Digits, not letters")
-    
+    except TypeError:
+
+        print("\nError: Invalid input type")
+
+print("When the numbers are 999 and 9: ")
+safe_divide(999, 9)
+print("When the numbers are 999 and 0: ")
+safe_divide(999, 0) 
+print("When the numbers are 999 and 'hello': ")
+safe_divide(999, "hello")

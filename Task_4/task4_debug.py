@@ -1,6 +1,9 @@
 # Corrected Code
 
 numbers = [1, 2, 3, 4, 5]
+print(numbers)
+
+print("After iteration:")
 
 for i in numbers[:]:
     numbers.remove(i)
