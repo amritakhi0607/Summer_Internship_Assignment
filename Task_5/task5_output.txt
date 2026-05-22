@@ -1,0 +1,91 @@
+
+Dataset Loaded Successfully
+
+First 5 Rows:
+
+   user_id  age         occupation work_mode      device_usage_type  ...  work_satisfaction  mental_state  burnout_risk  productivity_score  productivity_category
+0        1   56    Content Creator    Office  Entertainment-Centric  ...                  8      Balanced            46                 100                   High
+1        2   46            Student    Hybrid           Work-Centric  ...                  7      Balanced            57                  96                   High
+2        3   32  Software Engineer    Remote               Balanced  ...                  6      Balanced            29                  79                   High
+3        4   25           Designer    Office               Balanced  ...                  3       Burnout            57                  63                 Medium
+4        5   38            Analyst    Hybrid           Work-Centric  ...                  7       Focused            64                  89                   High
+
+[5 rows x 34 columns]
+
+Dataset Information:
+
+None
+
+Dataset Statistics:
+
+            user_id           age  daily_screen_time  social_media_hours  ...  emotional_exhaustion  work_satisfaction  burnout_risk  productivity_score
+count  5.000000e+06  5.000000e+06       5.000000e+06        4.900000e+06  ...          5.000000e+06       5.000000e+06  5.000000e+06        5.000000e+06
+mean   2.500000e+06  3.849935e+01       8.001010e+00        3.517651e+00  ...          5.502012e+00       5.500900e+00  4.858374e+01        7.144397e+01
+std    1.443376e+06  1.212046e+01       2.494805e+00        1.759434e+00  ...          2.871822e+00       2.872481e+00  2.207203e+01        2.149899e+01
+min    1.000000e+00  1.800000e+01       1.000000e+00        0.000000e+00  ...          1.000000e+00       1.000000e+00  0.000000e+00        0.000000e+00
+25%    1.250001e+06  2.800000e+01       6.300000e+00        2.300000e+00  ...          3.000000e+00       3.000000e+00  3.300000e+01        5.600000e+01
+50%    2.500000e+06  3.800000e+01       8.000000e+00        3.500000e+00  ...          6.000000e+00       6.000000e+00  4.800000e+01        7.300000e+01
+75%    3.750000e+06  4.900000e+01       9.700000e+00        4.700000e+00  ...          8.000000e+00       8.000000e+00  6.400000e+01        9.000000e+01
+max    5.000000e+06  5.900000e+01       1.800000e+01        1.200000e+01  ...          1.000000e+01       1.000000e+01  1.000000e+02        1.000000e+02
+
+[8 rows x 29 columns]
+
+Missing Values:
+
+user_id                         0
+age                             0
+occupation                      0
+work_mode                       0
+device_usage_type               0
+daily_screen_time               0
+social_media_hours         100000
+doomscrolling_duration          0
+app_switch_frequency            0
+notification_count              0
+smartphone_unlocks              0
+late_night_device_usage         0
+focus_sessions                  0
+deep_work_hours            100000
+distraction_frequency           0
+task_completion_rate            0
+concentration_score             0
+sleep_hours                100000
+sleep_quality                   0
+caffeine_intake                 0
+physical_activity               0
+stress_level                    0
+workspace_quality               0
+meeting_hours                   0
+internet_stability              0
+remote_work_days                0
+motivation_level           100000
+mental_fatigue                  0
+emotional_exhaustion            0
+work_satisfaction               0
+mental_state                    0
+burnout_risk                    0
+productivity_score              0
+productivity_category           0
+dtype: int64
+
+Missing Values Handled Successfully
+
+Duplicate Rows Found: 0
+Duplicate Rows Removed Successfully
+
+Categorical Columns Encoded Successfully
+
+Cleaned Dataset Saved Successfully
+
+Sample Dataset Saved Successfully
+
+Final Cleaned Dataset:
+
+   user_id  age  daily_screen_time  social_media_hours  ...  mental_state_Distracted  mental_state_Focused  productivity_category_Low  productivity_category_Medium
+0        1   56                8.8                 5.0  ...                    False                 False                      False                         False
+1        2   46               10.3                 2.2  ...                    False                 False                      False                         False
+2        3   32                6.5                 4.6  ...                    False                 False                      False                         False
+3        4   25                9.6                 1.2  ...                    False                 False                      False                          True
+4        5   38               13.3                 1.6  ...                    False                  True                      False                         False
+
+[5 rows x 44 columns]

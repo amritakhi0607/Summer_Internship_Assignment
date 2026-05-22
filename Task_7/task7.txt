@@ -1,0 +1,51 @@
+Task 7 - Insights Report
+
+--------------------------------------------------
+1. Introduction
+--------------------------------------------------
+
+The dataset focuses on digital burnout, productivity, screen usage, sleep quality, and mental fatigue among users. 
+The purpose of this analysis was to identify patterns and relationships affecting productivity and burnout risk.
+
+--------------------------------------------------
+2. Data Cleaning Summary
+--------------------------------------------------
+
+The dataset was preprocessed and cleaned using Python and Pandas. 
+Missing values were handled appropriately, duplicate rows were removed, and categorical features were encoded for better analysis and visualization.
+
+--------------------------------------------------
+3. Visualization Insights
+--------------------------------------------------
+
+Histogram:
+The histogram of daily screen time showed that most users spend moderate to high amounts of time on digital devices daily.
+
+Scatter Plot:
+The scatter plot between sleep hours and productivity score indicated that users with better sleep generally tend to have higher productivity levels.
+
+Bar Chart:
+The bar chart comparing burnout risk across different work modes suggested that certain work environments experience higher burnout risk than others.
+
+Boxplot:
+The boxplot of daily screen time revealed the presence of outliers, indicating that some users spend extremely high amounts of time on screens.
+
+Heatmap:
+The correlation heatmap highlighted strong relationships between stress level, mental fatigue, emotional exhaustion, burnout risk, and productivity score.
+
+--------------------------------------------------
+4. Key Findings
+--------------------------------------------------
+
+- Higher stress levels are associated with lower productivity.
+- Increased mental fatigue contributes to higher burnout risk.
+- Better sleep quality positively impacts concentration and productivity.
+- Excessive screen time and doomscrolling negatively affect focus and work performance.
+- Emotional exhaustion and burnout risk show strong correlation.
+
+--------------------------------------------------
+5. Conclusion
+--------------------------------------------------
+
+The analysis demonstrates that digital behavior, sleep patterns, stress levels, and mental fatigue significantly influence productivity and burnout risk. 
+The dataset provides meaningful insights that can be useful for future machine learning models, behavioral studies, and workplace productivity analysis.

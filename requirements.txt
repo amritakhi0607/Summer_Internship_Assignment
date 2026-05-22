@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+requests
+beautifulsoup4
+lxml
+snscrape
+selenium 
+webdriver-manager
+undetected-chromedriver
+--upgrade selenium webdriver-manager undetected-chromedriver

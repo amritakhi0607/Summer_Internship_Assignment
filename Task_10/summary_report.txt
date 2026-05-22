@@ -1,0 +1,25 @@
+TASK 10 - DATA SUMMARY REPORT
+==================================================
+
+Total Posts Collected: 30
+Total Unique Creators: 25
+Average Likes: 84.57
+
+Most Common Keywords:
+
+keyword
+AI generated videos         9
+Robotics demos              7
+Self-driving cars           6
+Semiconductor technology    4
+Sports highlights           4
+Name: count, dtype: int64
+
+Top Performing Posts:
+
+           username                                                                                                                                                                                                                                                                                                                                                                                       tweet_text   likes                                               tweet_link
+7     @Markoslavnic                                                                                      Marko Slavnic\n@Markoslavnic\n·\nMay 8\nThe quality of animation you can create on your own is truly amazing. We really are just limited by our imaginations at this point. Go tell your story! \n\nMade in \n@runwayml\n in a few hours and a handful of gens.\n0:46\n2 MB\nLoad video\n856\n2K\n14K\n6.6M  2000.0    https://x.com/Markoslavnic/status/2052797538885902418
+5     @railedbysora                                                                                                                                                                                                                                                     Sora ⍟\n@railedbysora\n·\nMay 14\nAI generated mukbang videos have been starting to go viral\n0:08\n345 KB\nLoad video\n158\n354\n1.3K\n9.2M   354.0    https://x.com/railedbysora/status/2054914738681708812
+24   @TheETFTracker      ETF Tracker\n@TheETFTracker\n·\nMay 14\nHere is the full suite of trading ETFs made by \n@DirexionLETFs\nDaily Bull & Bear 3X ETFs\n$SOXL\n Daily Semiconductor Bull 3X ETF\n$SPXL\n Daily S&P 500 Bull 3X ETF\n$SOXS\n Daily Semiconductor Bear 3X ETF\n$TECL\n Daily Technology Bull 3X ETF\n$MIDU\n Daily Mid Cap Bull 3X ETF\n$SPXS\n Daily S&P\nShow more\nLoad image\n6\n48\n238\n17K    48.0   https://x.com/TheETFTracker/status/2054956664550232242
+29  @SportsDigestHQ                                                                                                                                                                                                                                          Sports Highlights Digest\n@SportsDigestHQ\n·\nMay 16\nAn iconic surfing moment was brilliantly captured by David Tereva \nLoad video\n10\n39\n221\n7.6K    39.0  https://x.com/SportsDigestHQ/status/2055634873436807459
+25         @Mf360WW  Ankush Prajapati\n@Mf360WW\n·\nMay 21\nIndia’s semiconductor mission is shaping the next decade of industrial growth. \n\nFrom Dholera’s wafer fabs to India’s growing chip design leadership, the semiconductor ecosystem is rapidly expanding across manufacturing, R&D, packaging, and innovation.\n\nThe long-term vision:\nShow more\nLoad image\nViral Shah and 8 others\n2\n24\n90\n4.2K    24.0         https://x.com/Mf360WW/status/2057353790056198291
