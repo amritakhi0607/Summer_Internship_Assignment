@@ -98,7 +98,7 @@ This repository demonstrates practical implementation of:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Summer_Internship_Assignment.git
+git clone https://github.com/amritakhi0607/Summer_Internship_Assignment
 ```
 
 ### Navigate into the Project
